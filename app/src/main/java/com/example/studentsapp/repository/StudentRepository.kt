@@ -20,9 +20,10 @@ object StudentRepository {
             phone = phone,
             address = address,
             checked = false,
-            photoRes = R.drawable.student_avatar
+            photoRes = R.drawable.default_profile
         )
         list.add(0, s)
+
         return s
     }
 
